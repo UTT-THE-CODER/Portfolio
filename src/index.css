@@ -1,0 +1,66 @@
+@font-face {
+    font-family: "ShadowHand";
+    src: url("https://2ttf.com/webfont/UIswCwhB/webfont.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "ShadowHand", cursive;
+    font-weight: normal;
+}
+
+
+body {
+    font-family: "Space Grotesk", sans-serif;
+    background: #080808;
+    color: #fff;
+}
+
+button,
+a,
+p,
+span {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.page-section {
+    min-height: 100vh;
+    padding: 150px 8%;
+    border-bottom: 1px solid #222;
+}
+
+.page-section h1 {
+    margin-top: 30px;
+    font-size: clamp(48px, 8vw, 110px);
+    line-height: 0.95;
+    letter-spacing: -5px;
+}
+
+.page-section h2 {
+    font-size: clamp(36px, 6vw, 72px);
+}
